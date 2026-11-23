@@ -1,11 +1,18 @@
 {
-  "schema_version": 3,
+  "publication": {
+    "status": "review",
+    "gate_passed": false,
+    "errors": [
+      "only 3 sources; minimum 10",
+      "fewer than 3 editorial sources"
+    ],
+    "checked_at": "2026-11-23T10:51:09.193487+00:00"
+  },
   "identity": {
     "slug": "resident-evil-village",
     "title": "Resident Evil Village",
-    "steam_appid": 1196590,
     "seed_title": "Resident Evil Village",
-    "game_id": "game_452a31614c43a81e6639"
+    "steam_appid": 1196590
   },
   "release": {
     "date_text": "May 6, 2021"
@@ -32,7 +39,7 @@
       "Family Sharing"
     ],
     "platforms": [
-      "windows"
+      "Windows"
     ]
   },
   "editorial": {
@@ -63,65 +70,16 @@
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_7579d4a7916fb16607eae522844b307a74bd95ec.1920x1080.jpg?t=1776927117",
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_5cba45b96c65e0209c269e8d1d8865537927af33.1920x1080.jpg?t=1776927117"
     ],
-    "videos": [
-      {
-        "title": "Village_PV3_Multi_01_ESRB-EN_NoSub_FullHD.mp4",
-        "url": "",
-        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825272/movie.293x165.jpg?t=1615523902"
-      },
-      {
-        "title": "Village_2ndTrailer_Multi_01_ESRB_NoSub_EN_FullHD.mp4",
-        "url": "",
-        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256825258/movie.293x165.jpg?t=1615524000"
-      },
-      {
-        "title": "Village-SpecialDevMessage_NonSubs_ESRB_1080p.mp4",
-        "url": "",
-        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256789700/movie.293x165.jpg?t=1592542835"
-      },
-      {
-        "title": "Village_AnnounceTrailer_Multi_01_ESRB_EN_FullHD.mp4",
-        "url": "",
-        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256788758/movie.293x165.jpg?t=1591953125"
-      }
-    ],
-    "artwork": []
-  },
-  "requirements": {
-    "pc": {
-      "minimum": {
-        "raw": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (64 bit)<br></li><li><strong>Processor:</strong> AMD Ryzen 3 1200  ／ Intel Core i5-7500<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Additional Notes:</strong> Estimated performance (when set to Prioritize Performance): 1080p/60fps. ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2060 required to support ray tracing.</li></ul>"
-      },
-      "recommended": {
-        "raw": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (64 bit)/Windows 11 (64 bit)<br></li><li><strong>Processor:</strong> AMD Ryzen 5 3600 ／ Intel Core i7 8700<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 5700 ／ NVIDIA GeForce GTX 1070<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Additional Notes:</strong> Estimated performance: 1080p/60fps ・Framerate might drop in graphics-intensive scenes. ・AMD Radeon RX 6700 XT or NVIDIA GeForce RTX 2070 required to support ray tracing.</li></ul>"
-      }
-    },
-    "platforms": [
-      "windows"
-    ]
-  },
-  "links": {
-    "store": "https://store.steampowered.com/app/1196590/",
-    "official": "https://www.residentevil.com/village/"
-  },
-  "source": {
-    "name": "Steam Store API",
-    "url": "https://store.steampowered.com/api/appdetails?appids=1196590&l=english&cc=us",
-    "checked_at": "2026-08-24T12:46:25.971Z"
-  },
-  "publication": {
-    "status": "review",
-    "gate_passed": false,
-    "errors": [
-      "only 1 sources; minimum 10",
-      "fewer than 3 editorial sources"
-    ],
-    "checked_at": "2026-08-02T23:59:26.392255+00:00"
+    "videos": []
   },
   "ratings": {
     "igropoisk": 8.3,
     "users": null,
     "user_votes": 0
+  },
+  "links": {
+    "official": "https://www.residentevil.com/village/",
+    "store": "https://store.steampowered.com/app/1196590/"
   },
   "materials": {
     "reviews": [],
@@ -130,13 +88,30 @@
   },
   "sources": [
     {
+      "url": "https://www.residentevil.com/village/",
+      "domain": "residentevil.com",
+      "source_name": "Official website",
+      "title": "Resident Evil Villageï½CAPCOM",
+      "description": "Official website for Resident Evil Village--survival horror as you've never seen it.",
+      "published_at": "",
+      "checked_at": "2026-11-23T10:51:00.949046+00:00",
+      "type": "official",
+      "trust": 1.0,
+      "supports": [
+        "identity",
+        "editorial_reference"
+      ],
+      "fingerprint": "1a586c548e263399",
+      "match_score": 100.0
+    },
+    {
       "url": "https://store.steampowered.com/app/1196590/",
       "domain": "store.steampowered.com",
       "source_name": "Steam",
       "title": "Resident Evil Village",
       "description": "Experience survival horror like never before in the 8th major installment in the Resident Evil franchise - Resident Evil Village. With detailed graphics, intense first-person action and masterful storytelling, the terror has never felt more realistic.",
       "published_at": "",
-      "checked_at": "2026-08-02T23:59:26.391963+00:00",
+      "checked_at": "2026-11-23T10:51:09.193409+00:00",
       "type": "store",
       "trust": 0.98,
       "supports": [
@@ -150,11 +125,22 @@
       "match_score": 100
     },
     {
-      "title": "Steam Store API",
-      "source_name": "Steam Store API",
-      "url": "https://store.steampowered.com/api/appdetails?appids=1196590&l=english&cc=us",
-      "domain": "store.steampowered.com",
-      "checked_at": "2026-08-24T12:46:25.971Z"
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_Village",
+      "domain": "en.wikipedia.org",
+      "source_name": "Wikipedia",
+      "title": "Resident Evil Village",
+      "description": "Resident Evil Village is a 2021 survival horror game developed and published by Capcom. It is the sequel to Resident Evil 7: Biohazard (2017). Players control Ethan Winters, who searches for his kidnapped daughter in a mysterious European village filled with mutant creatures, which also holds secrets around the Umbrella Corporation. Village maintains survival horror elements from previous games, with players scavenging environments for items and managing resources while adding more action-oriented gameplay, with higher enemy counts and a greater emphasis on combat.",
+      "published_at": "",
+      "checked_at": "2026-11-23T10:51:00.859129+00:00",
+      "type": "database",
+      "trust": 0.82,
+      "supports": [
+        "identity",
+        "description",
+        "context"
+      ],
+      "fingerprint": "0c9cb19dbff318d5",
+      "match_score": 100.0
     }
   ]
 }
