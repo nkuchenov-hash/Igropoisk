@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "game_slug": "the-witcher-3-wild-hunt",
-  "checked_at": "2026-12-07T15:39:59.946Z",
+  "checked_at": "2026-12-14T21:06:51.814Z",
   "method": {
     "name": "Robust critic median",
     "description": "One normalized score per verified publication; the median limits outlier influence.",
@@ -20,8 +20,8 @@
       "score": 92,
       "normalized": 92,
       "status": "parsed",
-      "duration_ms": 201,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "duration_ms": 129,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     },
     {
       "publication": "GameSpot",
@@ -33,8 +33,8 @@
       ],
       "status": "error",
       "error": "HTTP 403",
-      "duration_ms": 107,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "duration_ms": 33,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     },
     {
       "publication": "IGN",
@@ -43,11 +43,10 @@
       "patterns": [
         "9\\.3\\s*(?:/\\s*10)?"
       ],
-      "score": 9.3,
-      "normalized": 93,
-      "status": "parsed",
-      "duration_ms": 805,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "status": "error",
+      "error": "HTTP 403",
+      "duration_ms": 40,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     },
     {
       "publication": "Game Informer",
@@ -58,8 +57,8 @@
       ],
       "status": "error",
       "error": "Score pattern not found",
-      "duration_ms": 284,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "duration_ms": 858,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     },
     {
       "publication": "Metacritic",
@@ -72,8 +71,8 @@
       "score": 92,
       "normalized": 92,
       "status": "parsed",
-      "duration_ms": 106,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "duration_ms": 684,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     },
     {
       "publication": "OpenCritic",
@@ -86,24 +85,22 @@
       "score": 93,
       "normalized": 93,
       "status": "parsed",
-      "duration_ms": 111,
-      "checked_at": "2026-12-07T15:39:59.946Z"
+      "duration_ms": 359,
+      "checked_at": "2026-12-14T21:06:51.814Z"
     }
   ],
   "calculation": {
     "values": [
       92,
-      93,
       92,
       93
     ],
     "sorted": [
       92,
       92,
-      93,
       93
     ],
-    "median_100": 92.5,
-    "score_10": 9.3
+    "median_100": 92,
+    "score_10": 9.2
   }
 }
